@@ -15,7 +15,7 @@ public class Truck extends Vehicle {
      * Օրինակ.  new Truck("Volvo", 2018, 5000).getBrand() -> "Volvo"
      */
     public Truck(String brand, int year, int cargoCapacityKg) {
-        super("TODO", 0);   // TODO INH-1: փոխիր՝ փոխանցիր brand և year
+        super(brand, year);   // TODO INH-1: փոխիր՝ փոխանցիր brand և year
         // TODO INH-1: վերագրիր cargoCapacityKg-ը և ջնջիր հետևյալ տողը
         this.cargoCapacityKg = cargoCapacityKg;
     }

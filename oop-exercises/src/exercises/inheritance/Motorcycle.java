@@ -12,7 +12,7 @@ public class Motorcycle extends Vehicle {
      * Օրինակ.  new Motorcycle("Ural", 1980, true).hasSidecar() -> true
      */
     public Motorcycle(String brand, int year, boolean hasSidecar) {
-        super("TODO", 0);   // TODO INH-3: փոխիր՝ փոխանցիր brand և year
+        super(brand, year);   // TODO INH-3: փոխիր՝ փոխանցիր brand և year
         // TODO INH-3: վերագրիր hasSidecar-ը և ջնջիր հետևյալ տողը
         this.hasSidecar = hasSidecar;
     }
@@ -26,7 +26,7 @@ public class Motorcycle extends Vehicle {
     @Override
     public String describe() {
         // TODO INH-4: Իրականացրու և ջնջիր հետևյալ տողը
-        return super.describe() + (hasSidecar ? ", with sidecar" : "no sidecar");
+        return super.describe() + (hasSidecar ? ", with sidecar" : ", no sidecar");
     }
 
     public boolean hasSidecar() {
