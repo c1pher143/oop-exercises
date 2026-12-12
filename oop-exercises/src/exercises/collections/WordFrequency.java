@@ -2,7 +2,7 @@ package exercises.collections;
 
 import java.util.List;
 import java.util.Map;
-
+import java.util.LinkedHashMap;
 /**
  * ՎԱՐԺՈՒԹՅՈՒՆ 3. Բառերի հաճախականություն (Map)։
  */
@@ -26,6 +26,10 @@ public final class WordFrequency {
      */
     public static Map<String, Integer> countWords(List<String> words) {
         // TODO COL-3: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO COL-3: countWords");
+        Map<String, Integer> counts = new LinkedHashMap<>();
+        for (String word : words) {
+            counts.merge(word, 1, Integer::sum);
+        }
+        return counts;
     }
 }

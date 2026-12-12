@@ -1,6 +1,9 @@
 package exercises.collections;
 
+import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
+import java.util.ArrayList;
 
 /**
  * ՎԱՐԺՈՒԹՅՈՒՆ 2. Կրկնությունների հեռացում (List և Set)։
@@ -29,6 +32,12 @@ public final class DuplicateRemoval {
      */
     public static List<String> removeDuplicates(List<String> items) {
         // TODO COL-2: Իրականացրու և ջնջիր հետևյալ տողը
-        throw new UnsupportedOperationException("TODO COL-2: removeDuplicates");
+        Set<String> set = new LinkedHashSet<>();
+        for (String item : items) {
+            if (item != null) {
+                set.add(item);
+            }
+        }
+        return new ArrayList<>(set);
     }
 }
